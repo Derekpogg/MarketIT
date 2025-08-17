@@ -1,0 +1,42 @@
+{
+  "name": "market-it-website",
+  "version": "1.0.0",
+  "description": "A stunning, dark-themed website for Market IT - AI-powered marketing solutions with engaging animations and modern design",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000",
+    "deploy": "echo 'Deploy to Netlify: git push origin main'",
+    "build": "echo 'No build step needed for static site'"
+  },
+  "keywords": [
+    "market-it",
+    "ai-marketing",
+    "website",
+    "dark-theme",
+    "futuristic",
+    "animations",
+    "responsive",
+    "modern",
+    "html",
+    "css",
+    "javascript",
+    "formspree"
+  ],
+  "author": "Market IT",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/market-it-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/market-it-website/issues"
+  },
+  "homepage": "https://github.com/yourusername/market-it-website#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
